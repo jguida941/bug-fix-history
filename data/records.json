@@ -1,0 +1,262 @@
+{
+  "auto": {
+    "jguida941/dijkstra-dashboard#13": {
+      "comment_id": 7758047658,
+      "event_id": 39527234744,
+      "ref": "jguida941/dijkstra-dashboard!16",
+      "revision": "c9d1b4b1716781076e5abb51271a5fe4b579dd98"
+    },
+    "jguida941/dijkstra-dashboard#19": {
+      "comment_id": 7758684456,
+      "event_id": 39529626034,
+      "ref": "jguida941/dijkstra-dashboard!21",
+      "revision": "528c45d026396a29a17aa2b0eec0f74db881f3c3"
+    },
+    "jguida941/dijkstra-dashboard#20": {
+      "comment_id": 7758685306,
+      "event_id": 39529629379,
+      "ref": "jguida941/dijkstra-dashboard!21",
+      "revision": "528c45d026396a29a17aa2b0eec0f74db881f3c3"
+    },
+    "jguida941/pysort-visualizer#1": {
+      "bug_label": "bug",
+      "event_id": 40934629974,
+      "ref": "jguida941/pysort-visualizer@18a67faad1be9214ea1857d6b103e46f3043cede",
+      "revision": "18a67faad1be9214ea1857d6b103e46f3043cede"
+    }
+  },
+  "candidates": [
+    "hypothesisworks/hypothesis!4993",
+    "hypothesisworks/hypothesis!5000",
+    "hypothesisworks/hypothesis!5007",
+    "hypothesisworks/hypothesis!5009",
+    "hypothesisworks/hypothesis!5013",
+    "hypothesisworks/hypothesis!5014",
+    "hypothesisworks/hypothesis#4992",
+    "hypothesisworks/hypothesis#4994",
+    "hypothesisworks/hypothesis#5002",
+    "hypothesisworks/hypothesis#5003",
+    "hypothesisworks/hypothesis#5010",
+    "hypothesisworks/hypothesis#5011",
+    "hypothesisworks/hypothesis#5012",
+    "hypothesisworks/hypothesis@2daafbbc10de947043e743f3f50394ab4ec96ff4",
+    "jguida941/dijkstra-dashboard!16",
+    "jguida941/dijkstra-dashboard!2",
+    "jguida941/dijkstra-dashboard!21",
+    "jguida941/dijkstra-dashboard!3",
+    "jguida941/dijkstra-dashboard!4",
+    "jguida941/dijkstra-dashboard!5",
+    "jguida941/dijkstra-dashboard#10",
+    "jguida941/dijkstra-dashboard#11",
+    "jguida941/dijkstra-dashboard#12",
+    "jguida941/dijkstra-dashboard#13",
+    "jguida941/dijkstra-dashboard#14",
+    "jguida941/dijkstra-dashboard#15",
+    "jguida941/dijkstra-dashboard#17",
+    "jguida941/dijkstra-dashboard#18",
+    "jguida941/dijkstra-dashboard#19",
+    "jguida941/dijkstra-dashboard#20",
+    "jguida941/dijkstra-dashboard#22",
+    "jguida941/dijkstra-dashboard#6",
+    "jguida941/dijkstra-dashboard#7",
+    "jguida941/dijkstra-dashboard#8",
+    "jguida941/dijkstra-dashboard#9",
+    "jguida941/dijkstra-dashboard@0fa994dd316005787349234df930d4e100af98d4",
+    "jguida941/dijkstra-dashboard@2b9216e0e85aa4be9eba8121d33492865dd1e29b",
+    "jguida941/dijkstra-dashboard@31f03f6b988506e4d7ef6b73e157cce4766ac4b0",
+    "jguida941/dijkstra-dashboard@528c45d026396a29a17aa2b0eec0f74db881f3c3",
+    "jguida941/dijkstra-dashboard@6a87ddd68cfc28376979d179b3783fcc5fd47122",
+    "jguida941/dijkstra-dashboard@a25f33452d125d583b5efd1fdf10711ea4b50aee",
+    "jguida941/dijkstra-dashboard@b7ed99dd9aa056f453edebb82ae5b9a96b28c1fe",
+    "jguida941/dijkstra-dashboard@c9d1b4b1716781076e5abb51271a5fe4b579dd98",
+    "jguida941/dijkstra-dashboard@cbde344450996b901c2c4c2d1ce85dd148148073",
+    "jguida941/pysort-visualizer#1",
+    "jguida941/pysort-visualizer#10",
+    "jguida941/pysort-visualizer#11",
+    "jguida941/pysort-visualizer#12",
+    "jguida941/pysort-visualizer#13",
+    "jguida941/pysort-visualizer#14",
+    "jguida941/pysort-visualizer#15",
+    "jguida941/pysort-visualizer#16",
+    "jguida941/pysort-visualizer#17",
+    "jguida941/pysort-visualizer#18",
+    "jguida941/pysort-visualizer#19",
+    "jguida941/pysort-visualizer#2",
+    "jguida941/pysort-visualizer#4",
+    "jguida941/pysort-visualizer#5",
+    "jguida941/pysort-visualizer#6",
+    "jguida941/pysort-visualizer#7",
+    "jguida941/pysort-visualizer#8",
+    "jguida941/pysort-visualizer#9",
+    "jguida941/pysort-visualizer@0cf560a918b8f8214f2799eba82709667477c3e3",
+    "jguida941/pysort-visualizer@18a67faad1be9214ea1857d6b103e46f3043cede",
+    "jguida941/pysort-visualizer@48ecdfbff55fb41cf68b61ab8aaeeec14489dccf",
+    "jguida941/pysort-visualizer@5696d65ef08cf248213e92b52485584d05dc458c",
+    "jguida941/pysort-visualizer@57dd430bf92bfa8c5c55a909143c45018859e9bc",
+    "jguida941/pysort-visualizer@5c3f0143fe33f54965948ec605ab2b3dd36dd587",
+    "jguida941/pysort-visualizer@7d5c3d6055518e7b3761726e9dd4546c2cd2b1c6",
+    "jguida941/pysort-visualizer@84439e2adb869b87345e8c0e5e3857de295c4ea5",
+    "jguida941/pysort-visualizer@b279868ca24eb3d8f4552e66408019f9fdcee246",
+    "jguida941/pysort-visualizer@b8dda51f696fa28c2164aae4a6a13d11e58dc0bc",
+    "jguida941/pysort-visualizer@c15945050248da417350fdd33ad2362eb1df7b50",
+    "jguida941/pysort-visualizer@c7d475d17860b3c5ca67507f0c399ded50c3d002",
+    "jguida941/pysort-visualizer@e0b26bab3349c89e590a672557347356e4023e54",
+    "jguida941/pysort-visualizer@efeb501eec603713e6ac2b896540d1034ade74f8",
+    "jguida941/pysort-visualizer@f6471bcf6ec6e37545bb2854eb645fda4a1fd2ef"
+  ],
+  "checked": "2026-12-29",
+  "counted": [
+    "hypothesisworks/hypothesis#4992",
+    "jguida941/dijkstra-dashboard#11",
+    "jguida941/dijkstra-dashboard#13",
+    "jguida941/dijkstra-dashboard#19",
+    "jguida941/dijkstra-dashboard#20",
+    "jguida941/dijkstra-dashboard#6",
+    "jguida941/pysort-visualizer#1",
+    "jguida941/pysort-visualizer#11",
+    "jguida941/pysort-visualizer#12"
+  ],
+  "items": {
+    "hypothesisworks/hypothesis!4993": {
+      "author_id": 197367371,
+      "date": "2026-11-30",
+      "own": true,
+      "sha": "66353c9091b4ccbbcc3c5a187b8cc2ed2a2f70ce",
+      "state": "merged-default"
+    },
+    "hypothesisworks/hypothesis#4992": {
+      "author_id": 197367371,
+      "date": "2026-11-30",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/dijkstra-dashboard!16": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "sha": "c9d1b4b1716781076e5abb51271a5fe4b579dd98",
+      "state": "merged-default"
+    },
+    "jguida941/dijkstra-dashboard!21": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "sha": "528c45d026396a29a17aa2b0eec0f74db881f3c3",
+      "state": "merged-default"
+    },
+    "jguida941/dijkstra-dashboard#11": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/dijkstra-dashboard#13": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/dijkstra-dashboard#19": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/dijkstra-dashboard#20": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/dijkstra-dashboard#6": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/dijkstra-dashboard@6a87ddd68cfc28376979d179b3783fcc5fd47122": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "sha": "6a87ddd68cfc28376979d179b3783fcc5fd47122",
+      "state": "default"
+    },
+    "jguida941/dijkstra-dashboard@cbde344450996b901c2c4c2d1ce85dd148148073": {
+      "author_id": 197367371,
+      "date": "2026-12-16",
+      "own": true,
+      "sha": "cbde344450996b901c2c4c2d1ce85dd148148073",
+      "state": "default"
+    },
+    "jguida941/pysort-visualizer#1": {
+      "author_id": 197367371,
+      "date": "2026-12-28",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/pysort-visualizer#11": {
+      "author_id": 197367371,
+      "date": "2026-12-28",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/pysort-visualizer#12": {
+      "author_id": 197367371,
+      "date": "2026-12-28",
+      "own": true,
+      "state": "closed"
+    },
+    "jguida941/pysort-visualizer@18a67faad1be9214ea1857d6b103e46f3043cede": {
+      "author_id": 197367371,
+      "date": "2026-12-28",
+      "own": true,
+      "sha": "18a67faad1be9214ea1857d6b103e46f3043cede",
+      "state": "default"
+    },
+    "jguida941/pysort-visualizer@efeb501eec603713e6ac2b896540d1034ade74f8": {
+      "author_id": 197367371,
+      "date": "2026-12-28",
+      "own": true,
+      "sha": "efeb501eec603713e6ac2b896540d1034ade74f8",
+      "state": "default"
+    }
+  },
+  "repos": {
+    "hypothesisworks/hypothesis": {
+      "default_tip": "9e779bb67ffb27380b603308a40ef623015f1956",
+      "fork": false,
+      "id": 8685799
+    },
+    "jguida941/dijkstra-dashboard": {
+      "default_tip": "528c45d026396a29a17aa2b0eec0f74db881f3c3",
+      "fork": false,
+      "id": 985184535
+    },
+    "jguida941/pysort-visualizer": {
+      "default_tip": "7d5c3d6055518e7b3761726e9dd4546c2cd2b1c6",
+      "fork": false,
+      "id": 1065595975
+    }
+  },
+  "suggestions": [
+    {
+      "issue": "hypothesisworks/hypothesis#4994",
+      "ref": "hypothesisworks/hypothesis!5000"
+    },
+    {
+      "issue": "hypothesisworks/hypothesis#5002",
+      "ref": "hypothesisworks/hypothesis!5007"
+    },
+    {
+      "issue": "hypothesisworks/hypothesis#5003",
+      "ref": "hypothesisworks/hypothesis!5009"
+    },
+    {
+      "issue": "jguida941/pysort-visualizer#2",
+      "ref": "jguida941/pysort-visualizer@e0b26bab3349c89e590a672557347356e4023e54"
+    }
+  ],
+  "user": "jguida941",
+  "user_id": 197367371,
+  "version": 1
+}
