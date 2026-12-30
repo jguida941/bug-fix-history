@@ -143,6 +143,60 @@
       "implementations": [],
       "issue": "jguida941/dijkstra-dashboard#13",
       "title": "Clicking Run during a layout change discarded the new trace"
+    },
+    {
+      "implementations": [
+        {
+          "ref": "jguida941/nodepad!14",
+          "relation": "full"
+        }
+      ],
+      "issue": "jguida941/nodepad#9",
+      "title": "A failed draft pull request left a promotion stuck after the branch was pushed"
+    },
+    {
+      "implementations": [
+        {
+          "ref": "jguida941/voiceterm@f2553d3651de37abc6a722cd41f4a30482144eba",
+          "relation": "full"
+        }
+      ],
+      "issue": "jguida941/voiceterm#12",
+      "title": "Esc and Ctrl+C were dropped in terminals with the Kitty keyboard protocol"
+    },
+    {
+      "implementations": [
+        {
+          "ref": "jguida941/jguida941!12",
+          "relation": "reference"
+        },
+        {
+          "ref": "jguida941/jguida941!17",
+          "relation": "full"
+        }
+      ],
+      "issue": "jguida941/jguida941#11",
+      "title": "The profile card showed a different contribution total than GitHub"
+    },
+    {
+      "implementations": [
+        {
+          "ref": "jguida941/jguida941!23",
+          "relation": "full"
+        }
+      ],
+      "issue": "jguida941/jguida941#22",
+      "title": "Merged pull requests in other people's repositories were missing from the profile's count"
+    },
+    {
+      "implementations": [
+        {
+          "ref": "jguida941/jguida941!27",
+          "relation": "full"
+        }
+      ],
+      "issue": "jguida941/jguida941#26",
+      "title": "An empty merge showed as \"recent push detected\" instead of its commit message"
     }
   ],
   "exclude": [],
