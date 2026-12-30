@@ -18,12 +18,12 @@ Last saved check: 2026-12-30 (UTC) · [Records](fixlog.json) · [GitHub facts](d
 | 2026‑12‑16 | dijkstra-dashboard | [Clicking Run during a layout change discarded the new trace](https://github.com/jguida941/dijkstra-dashboard/issues/13) | [PR #16](https://github.com/jguida941/dijkstra-dashboard/pull/16) |  |
 | 2026‑12‑16 | dijkstra-dashboard | [Long edge weights could disappear behind nodes](https://github.com/jguida941/dijkstra-dashboard/issues/19) | [PR #21](https://github.com/jguida941/dijkstra-dashboard/pull/21) | [test](https://github.com/jguida941/dijkstra-dashboard/blob/528c45d026396a29a17aa2b0eec0f74db881f3c3/tests/ui/test_cost_labels_ui.py#L12-L61) |
 | 2026‑12‑16 | dijkstra-dashboard | [Nodes and edge weights could overlap in tiny layouts](https://github.com/jguida941/dijkstra-dashboard/issues/20) | [PR #21](https://github.com/jguida941/dijkstra-dashboard/pull/21) | [test](https://github.com/jguida941/dijkstra-dashboard/blob/528c45d026396a29a17aa2b0eec0f74db881f3c3/tests/ui/test_cost_labels_ui.py#L93-L115) |
-| 2026‑12‑03 | nodepad | [A failed draft pull request left a promotion stuck after the branch was pushed](https://github.com/jguida941/nodepad/issues/9) | [PR #14](https://github.com/jguida941/nodepad/pull/14) |  |
+| 2026‑12‑03 | nodepad | [A failed draft pull request left a promotion stuck after the branch was pushed](https://github.com/jguida941/nodepad/issues/9) | [PR #14](https://github.com/jguida941/nodepad/pull/14) | [test](https://github.com/jguida941/nodepad/blob/9ea93038b628bb724fc39faf729eb74e33776b3f/tests/test_promotion_recovery.py#L20-L77) |
 | 2026‑11‑30 | hypothesisworks/hypothesis | [Shared strategies treated valid falsy keys as missing](https://github.com/hypothesisworks/hypothesis/issues/4992) | [PR #4993](https://github.com/hypothesisworks/hypothesis/pull/4993) | [test](https://github.com/hypothesisworks/hypothesis/blob/66353c9091b4ccbbcc3c5a187b8cc2ed2a2f70ce/hypothesis/tests/nocover/test_sharing.py#L30-L38) |
-| 2026‑11‑16 | jguida941 | [Merged pull requests in other people&#x27;s repositories were missing from the profile&#x27;s count](https://github.com/jguida941/jguida941/issues/22) | [PR #23](https://github.com/jguida941/jguida941/pull/23) |  |
-| 2026‑11‑16 | jguida941 | [An empty merge showed as &quot;recent push detected&quot; instead of its commit message](https://github.com/jguida941/jguida941/issues/26) | [PR #27](https://github.com/jguida941/jguida941/pull/27) |  |
-| 2026‑11‑15 | jguida941 | [The profile card showed a different contribution total than GitHub](https://github.com/jguida941/jguida941/issues/11) | [PR #17](https://github.com/jguida941/jguida941/pull/17) |  |
-| 2026‑03‑07 | voiceterm | [Esc and Ctrl+C were dropped in terminals with the Kitty keyboard protocol](https://github.com/jguida941/voiceterm/issues/12) | [f2553d365](https://github.com/jguida941/voiceterm/commit/f2553d3651de37abc6a722cd41f4a30482144eba) |  |
+| 2026‑11‑16 | jguida941 | [Merged pull requests in other people&#x27;s repositories were missing from the profile&#x27;s count](https://github.com/jguida941/jguida941/issues/22) | [PR #23](https://github.com/jguida941/jguida941/pull/23) | [test](https://github.com/jguida941/jguida941/blob/cf7af6d4ce6c132c2088284874d864ba9dd9fdd3/tests/github/test_github_client.py#L2986-L2996) |
+| 2026‑11‑16 | jguida941 | [An empty merge showed as &quot;recent push detected&quot; instead of its commit message](https://github.com/jguida941/jguida941/issues/26) | [PR #27](https://github.com/jguida941/jguida941/pull/27) | [test](https://github.com/jguida941/jguida941/blob/df6947cd7bca3b161499a822ae079bd0215e2e45/tests/pipeline/test_compute_metrics_accuracy.py#L207-L218) |
+| 2026‑11‑15 | jguida941 | [The profile card showed a different contribution total than GitHub](https://github.com/jguida941/jguida941/issues/11) | [PR #17](https://github.com/jguida941/jguida941/pull/17) | [test](https://github.com/jguida941/jguida941/blob/6fe6568538387420166913e8eaeabde3b6782464/tests/contracts/test_web_dashboard.py#L1104-L1136) |
+| 2026‑03‑07 | voiceterm | [Esc and Ctrl+C were dropped in terminals with the Kitty keyboard protocol](https://github.com/jguida941/voiceterm/issues/12) | [f2553d365](https://github.com/jguida941/voiceterm/commit/f2553d3651de37abc6a722cd41f4a30482144eba) | [test](https://github.com/jguida941/voiceterm/blob/f2553d3651de37abc6a722cd41f4a30482144eba/rust/src/bin/voiceterm/input/parser.rs#L450-L466) |
 
 <details>
 <summary>Show source links and notes</summary>
@@ -111,6 +111,7 @@ The interface could keep displaying an old path and active timeline after it rej
 
 - Issue: [#9](https://github.com/jguida941/nodepad/issues/9)
 - [PR #14](https://github.com/jguida941/nodepad/pull/14): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
+- Linked test for [PR #14](https://github.com/jguida941/nodepad/pull/14): [tests/test\_promotion\_recovery.py\#L20-L77](https://github.com/jguida941/nodepad/blob/9ea93038b628bb724fc39faf729eb74e33776b3f/tests/test_promotion_recovery.py#L20-L77) (source only; not a test run).
 
 ### Shared strategies treated valid falsy keys as missing
 
@@ -128,6 +129,7 @@ Explicit sharing keys such as zero and an empty string must not be treated as th
 
 - Issue: [#22](https://github.com/jguida941/jguida941/issues/22)
 - [PR #23](https://github.com/jguida941/jguida941/pull/23): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
+- Linked test for [PR #23](https://github.com/jguida941/jguida941/pull/23): [tests/github/test\_github\_client.py\#L2986-L2996](https://github.com/jguida941/jguida941/blob/cf7af6d4ce6c132c2088284874d864ba9dd9fdd3/tests/github/test_github_client.py#L2986-L2996) (source only; not a test run).
 
 ### An empty merge showed as &quot;recent push detected&quot; instead of its commit message
 
@@ -135,6 +137,7 @@ Explicit sharing keys such as zero and an empty string must not be treated as th
 
 - Issue: [#26](https://github.com/jguida941/jguida941/issues/26)
 - [PR #27](https://github.com/jguida941/jguida941/pull/27): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
+- Linked test for [PR #27](https://github.com/jguida941/jguida941/pull/27): [tests/pipeline/test\_compute\_metrics\_accuracy.py\#L207-L218](https://github.com/jguida941/jguida941/blob/df6947cd7bca3b161499a822ae079bd0215e2e45/tests/pipeline/test_compute_metrics_accuracy.py#L207-L218) (source only; not a test run).
 
 ### The profile card showed a different contribution total than GitHub
 
@@ -143,6 +146,7 @@ Explicit sharing keys such as zero and an empty string must not be treated as th
 - Issue: [#11](https://github.com/jguida941/jguida941/issues/11)
 - [PR #12](https://github.com/jguida941/jguida941/pull/12): listed by hand as a reference, not a fix; PR submitted by the profile account; merged; revision present on the observed default branch.
 - [PR #17](https://github.com/jguida941/jguida941/pull/17): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
+- Linked test for [PR #17](https://github.com/jguida941/jguida941/pull/17): [tests/contracts/test\_web\_dashboard.py\#L1104-L1136](https://github.com/jguida941/jguida941/blob/6fe6568538387420166913e8eaeabde3b6782464/tests/contracts/test_web_dashboard.py#L1104-L1136) (source only; not a test run).
 
 ### Esc and Ctrl+C were dropped in terminals with the Kitty keyboard protocol
 
@@ -150,6 +154,7 @@ Explicit sharing keys such as zero and an empty string must not be treated as th
 
 - Issue: [#12](https://github.com/jguida941/voiceterm/issues/12)
 - [f2553d365](https://github.com/jguida941/voiceterm/commit/f2553d3651de37abc6a722cd41f4a30482144eba): linked by hand; commit authored by the profile account; on the default branch.
+- Linked test for [f2553d365](https://github.com/jguida941/voiceterm/commit/f2553d3651de37abc6a722cd41f4a30482144eba): [rust/src/bin/voiceterm/input/parser.rs\#L450-L466](https://github.com/jguida941/voiceterm/blob/f2553d3651de37abc6a722cd41f4a30482144eba/rust/src/bin/voiceterm/input/parser.rs#L450-L466) (source only; not a test run).
 
 </details>
 

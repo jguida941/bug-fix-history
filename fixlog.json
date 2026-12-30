@@ -152,6 +152,13 @@
         }
       ],
       "issue": "jguida941/nodepad#9",
+      "test_source": {
+        "change": "jguida941/nodepad!14",
+        "revision": "9ea93038b628bb724fc39faf729eb74e33776b3f"
+      },
+      "tests": [
+        "tests/test_promotion_recovery.py#L20-L77"
+      ],
       "title": "A failed draft pull request left a promotion stuck after the branch was pushed"
     },
     {
@@ -162,6 +169,13 @@
         }
       ],
       "issue": "jguida941/voiceterm#12",
+      "test_source": {
+        "change": "jguida941/voiceterm@f2553d3651de37abc6a722cd41f4a30482144eba",
+        "revision": "f2553d3651de37abc6a722cd41f4a30482144eba"
+      },
+      "tests": [
+        "rust/src/bin/voiceterm/input/parser.rs#L450-L466"
+      ],
       "title": "Esc and Ctrl+C were dropped in terminals with the Kitty keyboard protocol"
     },
     {
@@ -176,6 +190,13 @@
         }
       ],
       "issue": "jguida941/jguida941#11",
+      "test_source": {
+        "change": "jguida941/jguida941!17",
+        "revision": "6fe6568538387420166913e8eaeabde3b6782464"
+      },
+      "tests": [
+        "tests/contracts/test_web_dashboard.py#L1104-L1136"
+      ],
       "title": "The profile card showed a different contribution total than GitHub"
     },
     {
@@ -186,6 +207,13 @@
         }
       ],
       "issue": "jguida941/jguida941#22",
+      "test_source": {
+        "change": "jguida941/jguida941!23",
+        "revision": "cf7af6d4ce6c132c2088284874d864ba9dd9fdd3"
+      },
+      "tests": [
+        "tests/github/test_github_client.py#L2986-L2996"
+      ],
       "title": "Merged pull requests in other people's repositories were missing from the profile's count"
     },
     {
@@ -196,6 +224,13 @@
         }
       ],
       "issue": "jguida941/jguida941#26",
+      "test_source": {
+        "change": "jguida941/jguida941!27",
+        "revision": "df6947cd7bca3b161499a822ae079bd0215e2e45"
+      },
+      "tests": [
+        "tests/pipeline/test_compute_metrics_accuracy.py#L207-L218"
+      ],
       "title": "An empty merge showed as \"recent push detected\" instead of its commit message"
     }
   ],
