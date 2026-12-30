@@ -4,7 +4,8 @@ on:
   push:
     paths: [fixlog.json, .github/workflows/fixlog.yml]
   schedule:
-    - cron: '37 8 * * *'
+    - cron: '0 20 * * *'
+      timezone: "America/New_York"
 permissions:
   contents: write
 jobs:
