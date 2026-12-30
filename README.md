@@ -2,7 +2,7 @@
 
 # FixLog
 
-[@jguida941](https://github.com/jguida941) has **9 recorded fixes** across 3 public projects. The table links problems, changes and tests where available. FixLog checks the change's GitHub record, not that the bug is gone.
+[@jguida941](https://github.com/jguida941) has **14 recorded fixes** across 6 public projects. The table links problems, changes and tests where available. FixLog checks the change's GitHub record, not that the bug is gone.
 
 Last saved check: 2026-12-30 (UTC) · [Records](fixlog.json) · [GitHub facts](data/records.json) · [Make your own](https://github.com/jguida941/fixlog/blob/main/GUIDE.md)
 
@@ -18,7 +18,12 @@ Last saved check: 2026-12-30 (UTC) · [Records](fixlog.json) · [GitHub facts](d
 | 2026‑12‑16 | dijkstra-dashboard | [Clicking Run during a layout change discarded the new trace](https://github.com/jguida941/dijkstra-dashboard/issues/13) | [PR #16](https://github.com/jguida941/dijkstra-dashboard/pull/16) |  |
 | 2026‑12‑16 | dijkstra-dashboard | [Long edge weights could disappear behind nodes](https://github.com/jguida941/dijkstra-dashboard/issues/19) | [PR #21](https://github.com/jguida941/dijkstra-dashboard/pull/21) | [test](https://github.com/jguida941/dijkstra-dashboard/blob/528c45d026396a29a17aa2b0eec0f74db881f3c3/tests/ui/test_cost_labels_ui.py#L12-L61) |
 | 2026‑12‑16 | dijkstra-dashboard | [Nodes and edge weights could overlap in tiny layouts](https://github.com/jguida941/dijkstra-dashboard/issues/20) | [PR #21](https://github.com/jguida941/dijkstra-dashboard/pull/21) | [test](https://github.com/jguida941/dijkstra-dashboard/blob/528c45d026396a29a17aa2b0eec0f74db881f3c3/tests/ui/test_cost_labels_ui.py#L93-L115) |
+| 2026‑12‑03 | nodepad | [A failed draft pull request left a promotion stuck after the branch was pushed](https://github.com/jguida941/nodepad/issues/9) | [PR #14](https://github.com/jguida941/nodepad/pull/14) |  |
 | 2026‑11‑30 | hypothesisworks/hypothesis | [Shared strategies treated valid falsy keys as missing](https://github.com/hypothesisworks/hypothesis/issues/4992) | [PR #4993](https://github.com/hypothesisworks/hypothesis/pull/4993) | [test](https://github.com/hypothesisworks/hypothesis/blob/66353c9091b4ccbbcc3c5a187b8cc2ed2a2f70ce/hypothesis/tests/nocover/test_sharing.py#L30-L38) |
+| 2026‑11‑16 | jguida941 | [Merged pull requests in other people&#x27;s repositories were missing from the profile&#x27;s count](https://github.com/jguida941/jguida941/issues/22) | [PR #23](https://github.com/jguida941/jguida941/pull/23) |  |
+| 2026‑11‑16 | jguida941 | [An empty merge showed as &quot;recent push detected&quot; instead of its commit message](https://github.com/jguida941/jguida941/issues/26) | [PR #27](https://github.com/jguida941/jguida941/pull/27) |  |
+| 2026‑11‑15 | jguida941 | [The profile card showed a different contribution total than GitHub](https://github.com/jguida941/jguida941/issues/11) | [PR #17](https://github.com/jguida941/jguida941/pull/17) |  |
+| 2026‑03‑07 | voiceterm | [Esc and Ctrl+C were dropped in terminals with the Kitty keyboard protocol](https://github.com/jguida941/voiceterm/issues/12) | [f2553d365](https://github.com/jguida941/voiceterm/commit/f2553d3651de37abc6a722cd41f4a30482144eba) |  |
 
 <details>
 <summary>Show source links and notes</summary>
@@ -100,6 +105,13 @@ The interface could keep displaying an old path and active timeline after it rej
 - [Maintainer's public report](https://github.com/jguida941/dijkstra-dashboard/issues/20#issuecomment-7758685306). GitHub recorded references to the PR and merge, not an exact closing commit. FixLog did not rerun the reported check.
 - Linked test for [PR #21](https://github.com/jguida941/dijkstra-dashboard/pull/21): [tests/ui/test\_cost\_labels\_ui.py\#L93-L115](https://github.com/jguida941/dijkstra-dashboard/blob/528c45d026396a29a17aa2b0eec0f74db881f3c3/tests/ui/test_cost_labels_ui.py#L93-L115) (source only; not a test run).
 
+### A failed draft pull request left a promotion stuck after the branch was pushed
+
+**Merged** · 2026-12-03 UTC · Issue closed
+
+- Issue: [#9](https://github.com/jguida941/nodepad/issues/9)
+- [PR #14](https://github.com/jguida941/nodepad/pull/14): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
+
 ### Shared strategies treated valid falsy keys as missing
 
 **Merged** · 2026-11-30 UTC · Issue closed
@@ -110,4 +122,43 @@ Explicit sharing keys such as zero and an empty string must not be treated as th
 - [PR #4993](https://github.com/hypothesisworks/hypothesis/pull/4993): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
 - Linked test for [PR #4993](https://github.com/hypothesisworks/hypothesis/pull/4993): [hypothesis/tests/nocover/test\_sharing.py\#L30-L38](https://github.com/hypothesisworks/hypothesis/blob/66353c9091b4ccbbcc3c5a187b8cc2ed2a2f70ce/hypothesis/tests/nocover/test_sharing.py#L30-L38) (source only; not a test run).
 
+### Merged pull requests in other people&#x27;s repositories were missing from the profile&#x27;s count
+
+**Merged** · 2026-11-16 UTC · Issue closed
+
+- Issue: [#22](https://github.com/jguida941/jguida941/issues/22)
+- [PR #23](https://github.com/jguida941/jguida941/pull/23): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
+
+### An empty merge showed as &quot;recent push detected&quot; instead of its commit message
+
+**Merged** · 2026-11-16 UTC · Issue closed
+
+- Issue: [#26](https://github.com/jguida941/jguida941/issues/26)
+- [PR #27](https://github.com/jguida941/jguida941/pull/27): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
+
+### The profile card showed a different contribution total than GitHub
+
+**Merged** · 2026-11-15 UTC · Issue closed
+
+- Issue: [#11](https://github.com/jguida941/jguida941/issues/11)
+- [PR #12](https://github.com/jguida941/jguida941/pull/12): listed by hand as a reference, not a fix; PR submitted by the profile account; merged; revision present on the observed default branch.
+- [PR #17](https://github.com/jguida941/jguida941/pull/17): linked by hand; PR submitted by the profile account; merged; revision present on the observed default branch.
+
+### Esc and Ctrl+C were dropped in terminals with the Kitty keyboard protocol
+
+**On default branch** · 2026-03-07 UTC · Issue closed
+
+- Issue: [#12](https://github.com/jguida941/voiceterm/issues/12)
+- [f2553d365](https://github.com/jguida941/voiceterm/commit/f2553d3651de37abc6a722cd41f4a30482144eba): linked by hand; commit authored by the profile account; on the default branch.
+
 </details>
+
+### Monthly activity
+
+Records with a linked default-branch change, grouped by their latest recorded date (UTC). One count per record, not per PR.
+
+| Month | Records | Relative activity |
+| --- | ---: | --- |
+| 2026-12 | 9 | `████████████` |
+| 2026-11 | 4 | `██████` |
+| 2026-03 | 1 | `██` |
