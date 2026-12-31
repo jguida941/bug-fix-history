@@ -10,7 +10,7 @@ permissions:
   contents: write
 jobs:
   fixlog:
-    uses: jguida941/fixlog/.github/workflows/fixlog.yml@94ed8ec25c16d18bf289117a93caaa45bc2a81d8
+    uses: jguida941/fixlog/.github/workflows/fixlog.yml@42780cc68fa368626a67ca58b2856d5db3508239
     with:
       bug_labels: bug
       charts: "true"
