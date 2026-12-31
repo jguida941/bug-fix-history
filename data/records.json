@@ -75,6 +75,12 @@
     "jguida941/fixlog!101",
     "jguida941/fixlog!102",
     "jguida941/fixlog!103",
+    "jguida941/fixlog!104",
+    "jguida941/fixlog!105",
+    "jguida941/fixlog!106",
+    "jguida941/fixlog!107",
+    "jguida941/fixlog!108",
+    "jguida941/fixlog!109",
     "jguida941/fixlog!11",
     "jguida941/fixlog!14",
     "jguida941/fixlog!15",
@@ -635,7 +641,7 @@
   "user_id": 197367371,
   "version": 1,
   "workflow": {
-    "fingerprint": "4cc8054f1e13d7c900d37779116eb33eea0c9d552f9c1701569fc73f35df887e",
+    "fingerprint": "2d0f71299951352a36ef09b9b2bf4aa807616a17a5ae8b96314401cbcb14fe20",
     "owner": "jguida941",
     "path": ".github/workflows/fixlog.yml",
     "values": {
@@ -643,6 +649,7 @@
         "bug"
       ],
       "charts": true,
+      "color": "purple",
       "issue_titles": true,
       "repositories": [
         "jguida941/*",

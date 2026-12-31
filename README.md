@@ -160,13 +160,3 @@ Explicit sharing keys such as zero and an empty string must not be treated as th
 - Linked test for [f2553d365](https://github.com/jguida941/voiceterm/commit/f2553d3651de37abc6a722cd41f4a30482144eba): [rust/src/bin/voiceterm/input/parser.rs\#L450-L466](https://github.com/jguida941/voiceterm/blob/f2553d3651de37abc6a722cd41f4a30482144eba/rust/src/bin/voiceterm/input/parser.rs#L450-L466) (source only; not a test run).
 
 </details>
-
-### Monthly activity
-
-Records with a linked default-branch change, grouped by their latest recorded date (UTC). One count per record, not per PR.
-
-| Month | Records | Relative activity |
-| --- | ---: | --- |
-| 2026-12 | 9 | `████████████` |
-| 2026-11 | 4 | `██████` |
-| 2026-03 | 1 | `██` |
