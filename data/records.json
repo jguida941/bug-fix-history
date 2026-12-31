@@ -90,6 +90,27 @@
     "jguida941/fixlog!53",
     "jguida941/fixlog!54",
     "jguida941/fixlog!56",
+    "jguida941/fixlog!57",
+    "jguida941/fixlog!58",
+    "jguida941/fixlog!59",
+    "jguida941/fixlog!60",
+    "jguida941/fixlog!61",
+    "jguida941/fixlog!62",
+    "jguida941/fixlog!63",
+    "jguida941/fixlog!64",
+    "jguida941/fixlog!65",
+    "jguida941/fixlog!66",
+    "jguida941/fixlog!67",
+    "jguida941/fixlog!68",
+    "jguida941/fixlog!69",
+    "jguida941/fixlog!70",
+    "jguida941/fixlog!71",
+    "jguida941/fixlog!72",
+    "jguida941/fixlog!73",
+    "jguida941/fixlog!74",
+    "jguida941/fixlog!75",
+    "jguida941/fixlog!77",
+    "jguida941/fixlog!79",
     "jguida941/fixlog!9",
     "jguida941/fixlog#1",
     "jguida941/fixlog#12",
@@ -124,6 +145,7 @@
     "jguida941/fixlog#52",
     "jguida941/fixlog#6",
     "jguida941/fixlog#7",
+    "jguida941/fixlog#78",
     "jguida941/fixlog#8",
     "jguida941/jguida941!45",
     "jguida941/jguida941!47",
@@ -462,7 +484,7 @@
       "id": 985184535
     },
     "jguida941/fixlog": {
-      "default_tip": "ec582fa15739d1a13adada856ec8c86286faf74a",
+      "default_tip": "e1112a961fd873a880380611450dc99b1bbb4175",
       "fork": false,
       "id": 1515801484
     },
@@ -505,6 +527,22 @@
       "ref": "jguida941/fixlog!9"
     },
     {
+      "issue": "jguida941/fixlog#37",
+      "ref": "jguida941/fixlog!59"
+    },
+    {
+      "issue": "jguida941/fixlog#37",
+      "ref": "jguida941/fixlog!79"
+    },
+    {
+      "issue": "jguida941/fixlog#38",
+      "ref": "jguida941/fixlog!57"
+    },
+    {
+      "issue": "jguida941/fixlog#38",
+      "ref": "jguida941/fixlog!79"
+    },
+    {
       "issue": "jguida941/fixlog#4",
       "ref": "jguida941/fixlog!14"
     },
@@ -513,12 +551,36 @@
       "ref": "jguida941/fixlog!9"
     },
     {
-      "issue": "jguida941/fixlog#42",
-      "ref": "jguida941/fixlog!28"
+      "issue": "jguida941/fixlog#40",
+      "ref": "jguida941/fixlog!58"
     },
     {
-      "issue": "jguida941/fixlog#42",
-      "ref": "jguida941/fixlog!29"
+      "issue": "jguida941/fixlog#40",
+      "ref": "jguida941/fixlog!79"
+    },
+    {
+      "issue": "jguida941/fixlog#41",
+      "ref": "jguida941/fixlog!63"
+    },
+    {
+      "issue": "jguida941/fixlog#41",
+      "ref": "jguida941/fixlog!79"
+    },
+    {
+      "issue": "jguida941/fixlog#46",
+      "ref": "jguida941/fixlog!67"
+    },
+    {
+      "issue": "jguida941/fixlog#46",
+      "ref": "jguida941/fixlog!79"
+    },
+    {
+      "issue": "jguida941/fixlog#47",
+      "ref": "jguida941/fixlog!68"
+    },
+    {
+      "issue": "jguida941/fixlog#47",
+      "ref": "jguida941/fixlog!79"
     },
     {
       "issue": "jguida941/fixlog#7",
