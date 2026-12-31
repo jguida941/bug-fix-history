@@ -13,6 +13,7 @@ jobs:
     uses: jguida941/fixlog/.github/workflows/fixlog.yml@81eff339dcfda32d81e100a915799702521da448
     with:
       bug_labels: bug
+      charts: true
       repositories: jguida941/*, hypothesisworks/hypothesis
       since: 2026-11-29
       issue_titles: true
