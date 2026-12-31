@@ -14,6 +14,7 @@ jobs:
     with:
       bug_labels: bug
       charts: "true"
+      color: purple
       repositories: jguida941/*, hypothesisworks/hypothesis
       since: "2026-11-29"
       issue_titles: "true"
