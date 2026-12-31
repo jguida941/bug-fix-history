@@ -111,7 +111,25 @@
     "jguida941/fixlog!75",
     "jguida941/fixlog!77",
     "jguida941/fixlog!79",
+    "jguida941/fixlog!80",
+    "jguida941/fixlog!81",
+    "jguida941/fixlog!82",
+    "jguida941/fixlog!83",
+    "jguida941/fixlog!84",
+    "jguida941/fixlog!85",
+    "jguida941/fixlog!86",
+    "jguida941/fixlog!87",
+    "jguida941/fixlog!89",
     "jguida941/fixlog!9",
+    "jguida941/fixlog!90",
+    "jguida941/fixlog!91",
+    "jguida941/fixlog!92",
+    "jguida941/fixlog!93",
+    "jguida941/fixlog!94",
+    "jguida941/fixlog!95",
+    "jguida941/fixlog!96",
+    "jguida941/fixlog!97",
+    "jguida941/fixlog!98",
     "jguida941/fixlog#1",
     "jguida941/fixlog#12",
     "jguida941/fixlog#13",
@@ -147,6 +165,7 @@
     "jguida941/fixlog#7",
     "jguida941/fixlog#78",
     "jguida941/fixlog#8",
+    "jguida941/fixlog#88",
     "jguida941/jguida941!45",
     "jguida941/jguida941!47",
     "jguida941/jguida941!48",
@@ -474,7 +493,7 @@
   },
   "repos": {
     "hypothesisworks/hypothesis": {
-      "default_tip": "d772a4212f56e8f22d6ad753b0c6c5ea788cf4fd",
+      "default_tip": "80114161edacebdb7a2a1f5b9b6dacac4cce002c",
       "fork": false,
       "id": 8685799
     },
@@ -484,12 +503,12 @@
       "id": 985184535
     },
     "jguida941/fixlog": {
-      "default_tip": "e1112a961fd873a880380611450dc99b1bbb4175",
+      "default_tip": "946b8d48bbc6b409e46aabed79c07f6264ebcd2b",
       "fork": false,
       "id": 1515801484
     },
     "jguida941/jguida941": {
-      "default_tip": "0d25d3f1a19b8366f13fa16ec28f34549736a120",
+      "default_tip": "21313c085fb38e4442dd22b0e8a4b0ced5ccb048",
       "fork": false,
       "id": 1162249246
     },
@@ -549,6 +568,10 @@
     {
       "issue": "jguida941/fixlog#4",
       "ref": "jguida941/fixlog!9"
+    },
+    {
+      "issue": "jguida941/fixlog#4",
+      "ref": "jguida941/fixlog!91"
     },
     {
       "issue": "jguida941/fixlog#40",
