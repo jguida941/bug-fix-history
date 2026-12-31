@@ -10,11 +10,12 @@ permissions:
   contents: write
 jobs:
   fixlog:
-    uses: jguida941/fixlog/.github/workflows/fixlog.yml@81eff339dcfda32d81e100a915799702521da448
+    uses: jguida941/fixlog/.github/workflows/fixlog.yml@107268c4e19e6f6f0cecbaabd9a29afeffaa1040
     with:
       bug_labels: bug
-      charts: true
+      charts: "true"
       repositories: jguida941/*, hypothesisworks/hypothesis
-      since: 2026-11-29
-      issue_titles: true
-      skip_if_all_commits_by_others: true
+      since: "2026-11-29"
+      issue_titles: "true"
+      skip_if_all_commits_by_others: "true"
+  
