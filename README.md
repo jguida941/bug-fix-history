@@ -6,6 +6,9 @@
 
 Last saved check: 2026-12-31 (UTC) · [Records](fixlog.json) · [GitHub facts](data/records.json) · [Make your own](https://github.com/jguida941/fixlog/blob/main/GUIDE.md)
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="data/fixes-over-time-dark.svg"><img src="data/fixes-over-time-light.svg" width="400" alt="14 fixes by month, 2026-03 to 2026-12. 2026-03: 1, 2026-11: 4, 2026-12: 9."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="data/fixes-by-project-dark.svg"><img src="data/fixes-by-project-light.svg" width="400" alt="14 fixes by project. dijkstra-dashboard: 5, jguida941: 3, pysort-visualizer: 3, hypothesisworks/hypothesis: 1, nodepad: 1, and 1 more project with 1 fix."></picture>
+
 ## History
 
 | Date | Project | Problem | Fix | Test |
