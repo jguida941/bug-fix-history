@@ -663,7 +663,7 @@
   "user_id": 197367371,
   "version": 1,
   "workflow": {
-    "fingerprint": "3281e06b954230a791b4a0430a26fa806ffd7656dcb1ff06c52ba8b021003558",
+    "fingerprint": "dc1d30a489664dd82b68cc6611d58d51b25bb3b251287efa514724080e994f8a",
     "owner": "jguida941",
     "path": ".github/workflows/fixlog.yml",
     "values": {
@@ -671,7 +671,7 @@
         "bug"
       ],
       "charts": true,
-      "color": "blue",
+      "color": "orange",
       "issue_titles": true,
       "layout": "cards",
       "repositories": [

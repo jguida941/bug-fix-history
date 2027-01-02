@@ -3,7 +3,7 @@
 <title>pysort-visualizer, Dec 28, 2026: Launcher repairs could change files outside the environment</title>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; font-size: 12px; fill: #59636e }
-.project, .button { font-weight: 600; fill: #0969da }
+.project, .button { font-weight: 600; fill: #bc4c00 }
 .title { font-size: 15px; font-weight: 600; fill: #1f2328 }
 .line { stroke: #d1d9e0 }
 </style>

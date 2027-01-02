@@ -6,7 +6,7 @@ text { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans
 .title { font-size: 15px; font-weight: 600; fill: #1f2328 }
 .name { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #1f2328 }
 .number { fill: #1f2328 }
-.bar { fill: #0969da }
+.bar { fill: #bc4c00 }
 .line { fill: none; stroke: #d1d9e0 }
 </style>
 <rect width="400" height="240" rx="8" fill="#ffffff"/>
