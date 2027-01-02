@@ -26,6 +26,16 @@
     }
   },
   "candidates": [
+    "boxed/mutmut!763",
+    "boxed/mutmut!783",
+    "boxed/mutmut!785",
+    "boxed/mutmut!787",
+    "boxed/mutmut#762",
+    "boxed/mutmut#774",
+    "boxed/mutmut#782",
+    "boxed/mutmut#784",
+    "boxed/mutmut#786",
+    "boxed/mutmut@cf328910e80a7f093b359ed152c6485f6edd9271",
     "hypothesisworks/hypothesis!4993",
     "hypothesisworks/hypothesis!5000",
     "hypothesisworks/hypothesis!5007",
@@ -330,7 +340,7 @@
     "jguida941/voiceterm@4cefd2779cbb91f2f043ba93140fa58cde2ce785",
     "jguida941/voiceterm@6c9b26030525a450242d761f219a444ae4c9b984"
   ],
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "counted": [
     "hypothesisworks/hypothesis#4992",
     "jguida941/dijkstra-dashboard#11",
@@ -525,6 +535,10 @@
     }
   },
   "repos": {
+    "boxed/mutmut": {
+      "fork": false,
+      "id": 73606074
+    },
     "hypothesisworks/hypothesis": {
       "default_tip": "05b86a76d215d78de7d26491847f5f7f2a841fa2",
       "fork": false,
@@ -536,12 +550,12 @@
       "id": 985184535
     },
     "jguida941/fixlog": {
-      "default_tip": "6c6bcf1214e9f0024c8babdd44955df61852f5af",
+      "default_tip": "d46b11555718495e1af452d568c33a04eba67f80",
       "fork": false,
       "id": 1515801484
     },
     "jguida941/jguida941": {
-      "default_tip": "6e3b82a53d31afdbb0be65ac55b56f54c61b6f59",
+      "default_tip": "73be7dd19504cdfb6f77cedc341f327532199a6f",
       "fork": false,
       "id": 1162249246
     },
@@ -562,6 +576,22 @@
     }
   },
   "suggestions": [
+    {
+      "issue": "boxed/mutmut#762",
+      "ref": "boxed/mutmut!763"
+    },
+    {
+      "issue": "boxed/mutmut#782",
+      "ref": "boxed/mutmut!783"
+    },
+    {
+      "issue": "boxed/mutmut#784",
+      "ref": "boxed/mutmut!785"
+    },
+    {
+      "issue": "boxed/mutmut#786",
+      "ref": "boxed/mutmut!787"
+    },
     {
       "issue": "hypothesisworks/hypothesis#4994",
       "ref": "hypothesisworks/hypothesis!5000"
@@ -663,7 +693,7 @@
   "user_id": 197367371,
   "version": 1,
   "workflow": {
-    "fingerprint": "dc1d30a489664dd82b68cc6611d58d51b25bb3b251287efa514724080e994f8a",
+    "fingerprint": "d8e9b4b96734f0a33cf453dccf4ec016e65788d68f3561b64023895c1d916832",
     "owner": "jguida941",
     "path": ".github/workflows/fixlog.yml",
     "values": {
@@ -671,12 +701,13 @@
         "bug"
       ],
       "charts": true,
-      "color": "orange",
+      "color": "blue",
       "issue_titles": true,
       "layout": "cards",
       "repositories": [
         "jguida941/*",
-        "hypothesisworks/hypothesis"
+        "hypothesisworks/hypothesis",
+        "boxed/mutmut"
       ],
       "since": "2026-11-29",
       "skip_if_all_commits_by_others": true

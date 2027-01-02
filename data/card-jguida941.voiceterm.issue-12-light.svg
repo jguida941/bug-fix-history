@@ -3,7 +3,7 @@
 <title>voiceterm, Mar 7, 2026: Esc and Ctrl+C were dropped in terminals with the Kitty keyboard protocol</title>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; font-size: 12px; fill: #59636e }
-.project, .button { font-weight: 600; fill: #bc4c00 }
+.project, .button { font-weight: 600; fill: #0969da }
 .title { font-size: 15px; font-weight: 600; fill: #1f2328 }
 .line { stroke: #d1d9e0 }
 </style>
