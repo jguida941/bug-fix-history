@@ -232,6 +232,23 @@
         "tests/pipeline/test_compute_metrics_accuracy.py#L207-L218"
       ],
       "title": "An empty merge showed as \"recent push detected\" instead of its commit message"
+    },
+    {
+      "implementations": [
+        {
+          "ref": "boxed/mutmut!785",
+          "relation": "full"
+        }
+      ],
+      "issue": "boxed/mutmut#784",
+      "test_source": {
+        "change": "boxed/mutmut!785",
+        "revision": "cf328910e80a7f093b359ed152c6485f6edd9271"
+      },
+      "tests": [
+        "tests/test_prepare.py#L129-L185"
+      ],
+      "title": "Changing a type stub could leave a surviving mutant marked as caught"
     }
   ],
   "exclude": [],
