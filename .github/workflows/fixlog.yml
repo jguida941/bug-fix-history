@@ -13,12 +13,12 @@ jobs:
     uses: jguida941/fixlog/.github/workflows/fixlog.yml@a66a2efb518ac3ac1b8ba7fe5feddd7baaf47270
     with:
       bug_labels: bug
-      # Give it orange SVG charts
+      # Give it blue SVG chart
       charts: "true"
-      color: orange
+      color: blue
       layout: cards
-      # Open source + main repo
-      repositories: jguida941/*, hypothesisworks/hypothesis
+      # Open-Source repos + main repo
+      repositories: jguida941/*, hypothesisworks/hypothesis , boxed/mutmut 
       since: "2026-11-29"
       issue_titles: "true"
       skip_if_all_commits_by_others: "true"
