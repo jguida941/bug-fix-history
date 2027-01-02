@@ -172,6 +172,7 @@
     "jguida941/fixlog#1",
     "jguida941/fixlog#12",
     "jguida941/fixlog#125",
+    "jguida941/fixlog#128",
     "jguida941/fixlog#13",
     "jguida941/fixlog#18",
     "jguida941/fixlog#2",
@@ -342,6 +343,7 @@
   ],
   "checked": "2027-01-02",
   "counted": [
+    "boxed/mutmut#784",
     "hypothesisworks/hypothesis#4992",
     "jguida941/dijkstra-dashboard#11",
     "jguida941/dijkstra-dashboard#13",
@@ -358,6 +360,19 @@
     "jguida941/voiceterm#12"
   ],
   "items": {
+    "boxed/mutmut!785": {
+      "author_id": 197367371,
+      "date": "2027-01-02",
+      "own": true,
+      "sha": "cf328910e80a7f093b359ed152c6485f6edd9271",
+      "state": "merged-default"
+    },
+    "boxed/mutmut#784": {
+      "author_id": 197367371,
+      "date": "2027-01-02",
+      "own": true,
+      "state": "closed"
+    },
     "hypothesisworks/hypothesis!4993": {
       "author_id": 197367371,
       "date": "2026-11-30",
@@ -536,6 +551,7 @@
   },
   "repos": {
     "boxed/mutmut": {
+      "default_tip": "cf328910e80a7f093b359ed152c6485f6edd9271",
       "fork": false,
       "id": 73606074
     },
@@ -583,10 +599,6 @@
     {
       "issue": "boxed/mutmut#782",
       "ref": "boxed/mutmut!783"
-    },
-    {
-      "issue": "boxed/mutmut#784",
-      "ref": "boxed/mutmut!785"
     },
     {
       "issue": "boxed/mutmut#786",
